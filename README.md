@@ -19,3 +19,9 @@ Tenant isolation, station-level authorization, immutable posted journals, atomic
 Next.js/TypeScript, PostgreSQL, Supabase Auth and managed Postgres, Tailwind CSS, PWA, Vercel (subject to hosting and cost verification). No payment processing or external bank integration in MVP.
 ## Governance
 Product owner and CTO approve requirements and architecture. Accounting, security, UX and QA sign off before release; named staff and actual tests remain pending. Zero downtime is a deployment objective, not a guarantee.
+
+## Implementation handoff
+- [Implementation playbook and tickets](docs/IMPLEMENTATION-PLAYBOOK.md)
+- [Pending decisions](docs/DECISIONS.md)
+- [Theme tokens](design/tokens.css) and [brand assets](public/brand/README.md)
+- Run `node scripts/check-loc.mjs` for the source size guard (300 target, 450 hard max). Full application CI is planned for E0.
