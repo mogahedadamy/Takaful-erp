@@ -102,7 +102,7 @@ body:not([data-page='0']) main{margin:0 auto}
   width:clamp(100px,29vw,124px);
   max-width:100%;
   height:auto;
-  aspect-ratio:320 / 131;
+  aspect-ratio:400 / 170;
   object-fit:contain;
   object-position:left center;
   flex-shrink:0;
