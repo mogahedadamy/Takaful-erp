@@ -1,0 +1,2 @@
+# Brand delivery
+Expected transparent assets: logo-light.png, logo-dark.png; use identical dimensions and geometry. Light logo on light surfaces; dark logo on dark hero/surface regardless of app theme. Select using theme/surface props with system fallback. Original source screenshot is not final vector master; obtain approved SVG/PSD before production. Preserve orange fuel drop and Arabic wordmark; no Bravo marks. Verify at 96/144/240 CSS px and on both backgrounds. Do not add customer screenshots.

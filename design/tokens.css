@@ -1,0 +1,24 @@
+:root,[data-theme="light"] {
+  color-scheme:light;
+  --canvas:#F8FAFC;--surface:#FFFFFF;--surface-muted:#ECFDF5;
+  --text:#10251E;--text-muted:#475569;--border:#CBD5E1;
+  --brand:#064E3B;--action:#047857;--on-action:#FFFFFF;
+  --accent:#F59E0B;--on-accent:#022C22;--danger:#B91C1C;
+  --radius-card:16px;--radius-pill:999px;--touch-min:44px;
+}
+[data-theme="dark"] {
+  color-scheme:dark;
+  --canvas:#0B1714;--surface:#132620;--surface-muted:#1B3028;
+  --text:#F1F5F2;--text-muted:#B4C8BF;--border:#38534A;
+  --brand:#6EE7B7;--action:#34D399;--on-action:#022C22;
+  --accent:#FBBF24;--on-accent:#022C22;--danger:#FCA5A5;
+}
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme]),[data-theme="system"] {
+    color-scheme:dark;
+    --canvas:#0B1714;--surface:#132620;--surface-muted:#1B3028;
+    --text:#F1F5F2;--text-muted:#B4C8BF;--border:#38534A;
+    --brand:#6EE7B7;--action:#34D399;--on-action:#022C22;
+    --accent:#FBBF24;--on-accent:#022C22;--danger:#FCA5A5;
+  }
+}
