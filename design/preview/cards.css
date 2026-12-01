@@ -55,3 +55,7 @@ dialog::backdrop{background:#0008}dialog p{margin:12px 0 20px}
 @media(max-width:359px){.grid:not(.metrics){grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:115px}.quick{gap:5px}.pill{font-size:11px}}
 @media(min-width:768px){.metrics{grid-template-columns:repeat(4,minmax(0,1fr))}.grid:not(.metrics){grid-template-columns:repeat(4,minmax(0,1fr))}.card-list{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:190px}.tile{min-height:140px}}
 @media(prefers-reduced-motion:no-preference){.tile,.pill{transition:transform .15s}.tile:active,.pill:active{transform:scale(.97)}}
+
+body:not([data-page='0']) .top{padding-bottom:22px}
+body:not([data-page='0']) main{margin:0 auto}
+body:not([data-page='0']) main>.section:first-child{margin-top:20px}
