@@ -25,3 +25,6 @@ Product owner and CTO approve requirements and architecture. Accounting, securit
 - [Pending decisions](docs/DECISIONS.md)
 - [Theme tokens](design/tokens.css) and [brand assets](public/brand/README.md)
 - Run `node scripts/check-loc.mjs` for the source size guard (300 target, 450 hard max). Full application CI is planned for E0.
+
+## Card-first UI reference
+- [Visual prototype](design/preview/index.html) — open locally after cloning; synthetic data, theme/station/tab switching. [Mandatory card design rules](docs/UI-UX-DESIGN-SYSTEM.md#card-first-visual-contract--mandatory-owner-feedback).
